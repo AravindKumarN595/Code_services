@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #f4f4f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      background: #4CAF50;
+      color: white;
+      width: 100%;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.2rem;
+    }
+
+    .container {
+      max-width: 800px;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .benefits {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin: 20px 0;
+      padding-left: 20px;
+    }
+
+    .benefits li {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+
+    .cta-button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .cta-button:hover {
+      background: #45a049;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background: #4CAF50;
+      color: white;
+    }
+
+    /* Scroll Animation */
+    .hidden {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease-out;
+    }
+
+    .show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Stuck with a Coding Problem?</h1>
+    <p>Get instant solutions delivered to your WhatsApp in 2–3 hours!</p>
+  </header>
+
+  <div class="container hidden">
+    <h2>Why Choose Us?</h2>
+    <ul class="benefits">
+      <li>✅ Output-based questions solved quickly</li>
+      <li>✅ Debugging & explanations included</li>
+      <li>✅ Full code solutions at affordable prices</li>
+      <li>✅ Delivered straight to WhatsApp</li>
+    </ul>
+  </div>
+
+  <div class="container hidden">
+    <h2>💰 Services & Pricing (Limited Time 50% OFF!)</h2>
+    <table>
+      <tr>
+        <th>Service</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Only Output (no code)</td>
+        <td><del>₹100</del> <span style="color:green; font-weight:bold;">₹50</span></td>
+      </tr>
+      <tr>
+        <td>Code + Output</td>
+        <td><del>₹160</del> <span style="color:green; font-weight:bold;">₹80</span></td>
+      </tr>
+      <tr>
+        <td>Code + Output + Explanation (step by step)</td>
+        <td><del>₹200</del> <span style="color:green; font-weight:bold;">₹100</span></td>
+      </tr>
+      <tr>
+        <td>Urgent Delivery (&lt; 1 hr)</td>
+        <td>Extra <span style="color:red; font-weight:bold;">₹20</span></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="container hidden">
+    <h2>📦 Delivery System</h2>
+    <ul>
+      <li>✅ You submit your problem via the form</li>
+      <li>✅ We solve and prepare:</li>
+      <ul>
+        <li>📷 Output screenshot</li>
+        <li>💻 Code file (if chosen)</li>
+      </ul>
+      <li>✅ Delivered straight to <b>WhatsApp / Telegram / Email</b></li>
+    </ul>
+  </div>
+
+  <div class="container hidden">
+    <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="cta-button">Submit Your Problem</a>
+  </div>
+
+  <footer>
+    &copy; 2025 Quick Coding Solutions. All rights reserved.
+  </footer>
+
+  <script>
+    const hiddenElements = document.querySelectorAll('.hidden');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    hiddenElements.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
